@@ -1,0 +1,1170 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Teczka — tablica online do korepetycji</title>
+    <link rel="icon" type="image/png" href="/favicon.png?v=1" />
+    <meta
+      name="description"
+      content="Tablica online do korepetycji z każdego przedmiotu. Piszcie razem na żywo, wklejajcie materiały i zachowujcie notatki. Otwórz Teczkę i zaproś ucznia linkiem."
+    />
+    <link rel="canonical" href="http://127.0.0.1:8000/" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#325945" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pl_PL" />
+    <meta property="og:site_name" content="Teczka" />
+    <meta property="og:title" content="Teczka — tablica online do korepetycji" />
+    <meta
+      property="og:description"
+      content="Wyślij link. Wklej zadanie. Piszcie i rozwiązujcie je razem na tablicy online."
+    />
+    <meta property="og:url" content="http://127.0.0.1:8000/" />
+    <meta property="og:image" content="http://127.0.0.1:8000/social-preview.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Teczka — tablica online do korepetycji. Jedna tablica. Wasza lekcja."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Teczka — tablica online do korepetycji" />
+    <meta
+      name="twitter:description"
+      content="Wspólne pisanie, własne materiały i zapisane notatki. Jedno miejsce na korepetycje z każdego przedmiotu."
+    />
+    <meta name="twitter:image" content="http://127.0.0.1:8000/social-preview.png" />
+    <script src="/js/seo-client.js"></script>
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"http://127.0.0.1:8000/#website","url":"http://127.0.0.1:8000/","name":"Teczka","inLanguage":"pl-PL"},{"@type":"WebPage","@id":"http://127.0.0.1:8000/#webpage","url":"http://127.0.0.1:8000/","name":"Teczka — tablica online do korepetycji","description":"Tablica online do wspólnego pisania, rozwiązywania zadań i prowadzenia korepetycji.","inLanguage":"pl-PL","isPartOf":{"@id":"http://127.0.0.1:8000/#website"},"about":{"@id":"http://127.0.0.1:8000/#app"}},{"@type":"WebApplication","@id":"http://127.0.0.1:8000/#app","name":"Teczka","url":"http://127.0.0.1:8000/","applicationCategory":"EducationalApplication","operatingSystem":"Web browser","inLanguage":"pl-PL","browserRequirements":"Wymaga JavaScript i połączenia z internetem","featureList":["Wspólne pisanie na tablicy online","Udostępnianie tablicy przez link","Wklejanie obrazów i tekstu","Karty wzorów CKE","Kalkulator","Foldery i zapisane tablice"]}]}
+    </script>
+    <link rel="stylesheet" href="/css/layout.css" />
+    <link rel="stylesheet" href="/css/board.css" />
+    <link rel="stylesheet" href="/css/product.css" />
+    <link rel="stylesheet" href="/css/lesson-tools.css" />
+    <link rel="stylesheet" href="/css/contrast.css" id="board-paper-contrast" />
+    <link rel="stylesheet" href="/css/components.css" />
+  </head>
+  <body>
+    <div id="landing" class="landing">
+      <nav class="site-nav">
+        <a href="#" class="brand" data-action="home">Teczka</a>
+        <div class="nav-links"><a href="#pracownia">Pracownia</a><a href="#cennik">Plan</a></div>
+        <div class="nav-actions">
+          <button id="landingLogin" class="btn btn-quiet" data-action="login">Zaloguj się</button
+          ><button id="landingRegister" class="btn btn-primary btn-small" data-action="start">
+            Załóż konto ↗
+          </button>
+        </div>
+      </nav>
+      <main>
+        <section class="studio-hero">
+          <div class="studio-copy">
+            <span class="small-label">TABLICA DO KOREPETYCJI ONLINE</span>
+            <h1>Tablica online.<br /><em>Wasza lekcja.</em></h1>
+            <p>Wyślij link. Wklej zadanie. Rozwiązujcie je razem.</p>
+            <div class="hero-actions">
+              <button class="btn btn-primary hero-create" data-action="guest-board">
+                Otwórz tablicę <span>↗</span></button
+              ><button class="btn demo-button" data-action="demo">
+                <span aria-hidden="true">▷</span> Demo
+              </button>
+            </div>
+            <div class="hero-proof"><span>↗ Wspólna praca na żywo</span></div>
+          </div>
+          <div class="hero-lessons">
+            <div class="lesson-art">
+              <div class="lesson-top"><span>MATEMATYKA / TRYGONOMETRIA</span><span>01</span></div>
+              <svg
+                id="uc"
+                viewBox="0 0 540 330"
+                role="slider"
+                tabindex="0"
+                aria-label="Kąt alfa, przeciągnij lub użyj strzałek"
+                aria-valuemin="0"
+                aria-valuemax="360"
+                aria-valuenow="40"
+              >
+                <defs>
+                  <pattern id="paperDots" width="22" height="22" patternUnits="userSpaceOnUse">
+                    <circle cx="1" cy="1" r=".8" fill="var(--dots)" />
+                  </pattern>
+                </defs>
+                <rect width="540" height="330" fill="url(#paperDots)" />
+                <g id="grid" stroke="var(--faint)" stroke-width="1" stroke-dasharray="2 4"></g>
+                <g fill="none" stroke-linecap="round" stroke="var(--muted)" stroke-width="1.4">
+                  <path d="M24 140H208M120 232V48" />
+                  <path d="M200 135L210 140L200 145M115 58L120 47L125 58" />
+                  <path d="M252 140H528M252 236V44" />
+                  <path d="M518 135L529 140L518 145M247 54L252 43L257 54" />
+                </g>
+                <circle
+                  cx="120"
+                  cy="140"
+                  r="86"
+                  fill="none"
+                  stroke="var(--primary)"
+                  stroke-width="2.5"
+                />
+                <path
+                  id="fs"
+                  fill="none"
+                  stroke="var(--sin)"
+                  stroke-width="1.4"
+                  stroke-dasharray="3 5"
+                  opacity=".55"
+                />
+                <path
+                  id="fc"
+                  fill="none"
+                  stroke="var(--cos)"
+                  stroke-width="1.4"
+                  stroke-dasharray="3 5"
+                  opacity=".55"
+                />
+                <path
+                  id="ts"
+                  fill="none"
+                  stroke="var(--sin)"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  id="tc"
+                  fill="none"
+                  stroke="var(--cos)"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path id="cur" stroke="var(--muted)" stroke-width="1" stroke-dasharray="4 4" />
+                <path id="link" stroke="var(--sin)" stroke-width="1.3" stroke-dasharray="5 5" />
+                <path
+                  id="rad"
+                  stroke="var(--primary)"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                />
+                <path id="cosL" stroke="var(--cos)" stroke-width="4" stroke-linecap="round" />
+                <path id="sinL" stroke="var(--sin)" stroke-width="4" stroke-linecap="round" />
+                <path id="arc" fill="none" stroke="var(--primary)" stroke-width="1.6" />
+                <circle id="pt" r="5" fill="var(--primary)" />
+                <circle id="dS" r="5.5" fill="var(--sin)" />
+                <circle id="dC" r="5.5" fill="var(--cos)" />
+                <g font-family="Georgia,serif" font-size="15">
+                  <text id="tA" fill="var(--primary)">α</text>
+                  <text id="tC" fill="var(--cos)">cos α</text>
+                  <text id="tS" fill="var(--sin)">sin α</text>
+                  <text x="262" y="40" fill="var(--sin)" font-size="14">sin α</text>
+                  <text x="312" y="40" fill="var(--cos)" font-size="14">cos α</text>
+                  <text x="42" y="312" fill="var(--ink)" font-size="22">sin² α + cos² α = 1</text>
+                </g>
+                <g
+                  id="ticks"
+                  font-family="Georgia,serif"
+                  font-size="12"
+                  fill="var(--muted)"
+                  text-anchor="middle"
+                ></g>
+                <g font-family="system-ui,sans-serif" font-size="10" fill="var(--muted)">
+                  <text x="244" y="68" text-anchor="end">1</text>
+                  <text x="244" y="218" text-anchor="end">−1</text>
+                  <text x="244" y="144" text-anchor="end">0</text>
+                </g>
+              </svg>
+              <div class="circle-controls">
+                <label for="angleControl">Kąt α</label
+                ><input
+                  id="angleControl"
+                  type="range"
+                  min="0"
+                  max="360"
+                  value="45"
+                  step="1"
+                  aria-label="Kąt alfa w stopniach"
+                /><button id="circleReset" type="button">45°</button>
+              </div>
+              <div class="lesson-foot">
+                <span class="ink-dot"></span>Przeciągnij punkt lub zmień kąt suwakiem.<span
+                  class="vals"
+                  ><span id="oA">α = 40°</span><span class="c" id="oC">cos 0,77</span
+                  ><span class="s" id="oS">sin 0,64</span></span
+                >
+              </div>
+            </div>
+            <div class="lesson-examples hero-examples">
+              <div class="example-sheets">
+                <article class="example-sheet parabola-sheet">
+                  <header><span>MATEMATYKA / FUNKCJA KWADRATOWA</span><span>02</span></header>
+                  <div class="sheet-content">
+                    <h3>Jeden współczynnik.<br />Inny wykres.</h3>
+                    <svg
+                      viewBox="0 0 520 270"
+                      role="img"
+                      aria-label="Wykres funkcji kwadratowej y równa się a razy x kwadrat"
+                    >
+                      <defs>
+                        <pattern
+                          id="parabolaGrid"
+                          width="30"
+                          height="30"
+                          patternUnits="userSpaceOnUse"
+                        >
+                          <path d="M30 0H0V30" fill="none" stroke="#e1e4d6" stroke-width=".7" />
+                        </pattern>
+                      </defs>
+                      <rect x="25" y="15" width="470" height="240" fill="url(#parabolaGrid)" />
+                      <path
+                        d="M40 235H485m-8-4 8 4-8 4M260 250V25m-4 8 4-8 4 8"
+                        fill="none"
+                        stroke="#788b72"
+                      />
+                      <text x="485" y="255">x</text>
+                      <text x="275" y="32">y</text>
+                      <text x="245" y="254">0</text>
+                      <path
+                        id="parabolaCurve"
+                        d=""
+                        fill="none"
+                        stroke="#365c47"
+                        stroke-width="2.5"
+                      />
+                      <path
+                        id="parabolaGuide"
+                        d=""
+                        fill="none"
+                        stroke="#b49455"
+                        stroke-dasharray="4 5"
+                      />
+                      <circle
+                        id="parabolaPoint"
+                        r="6"
+                        fill="#b49455"
+                        stroke="#fffdf5"
+                        stroke-width="2"
+                      />
+                      <text id="parabolaEquation" x="45" y="45">y = x²</text></svg
+                    ><label for="parabolaA"
+                      ><span>Współczynnik a</span><output id="parabolaValue">1,0</output></label
+                    ><input
+                      id="parabolaA"
+                      type="range"
+                      min="0.4"
+                      max="1.8"
+                      step="0.1"
+                      value="1"
+                    />
+                  </div>
+                  <footer>Wierzchołek zostaje w miejscu. Zmienia się szerokość paraboli.</footer>
+                </article>
+                <article class="example-sheet spring-sheet">
+                  <header><span>FIZYKA / DRGANIA</span><span>03</span></header>
+                  <div class="sheet-content">
+                    <h3>Od wychylenia<br />do równowagi.</h3>
+                    <svg
+                      viewBox="0 0 520 270"
+                      role="img"
+                      aria-label="Ciężarek na sprężynie wykonujący ruch harmoniczny"
+                    >
+                      <path
+                        d="M50 65V205m-9-135 9-5m-9 20 9-5m-9 20 9-5m-9 20 9-5m-9 20 9-5m-9 20 9-5m-9 20 9-5m-9 20 9-5m-9 20 9-5M50 205H480"
+                        stroke="#788b72"
+                        fill="none"
+                      />
+                      <path d="M285 70V235" stroke="#bac4ae" stroke-dasharray="4 5" />
+                      <text x="280" y="255">0</text>
+                      <text x="460" y="255">x</text>
+                      <path
+                        id="springCoil"
+                        fill="none"
+                        stroke="#72886a"
+                        stroke-width="2"
+                        stroke-linejoin="round"
+                      />
+                      <g id="springMass">
+                        <rect
+                          x="-29"
+                          y="111"
+                          width="58"
+                          height="72"
+                          rx="4"
+                          fill="#e2e7d6"
+                          stroke="#52724f"
+                          stroke-width="1.5"
+                        />
+                        <text x="0" y="153" text-anchor="middle" fill="#365c47">m</text>
+                        <circle cx="-17" cy="194" r="10" fill="#fffdf5" stroke="#52724f" />
+                        <circle cx="17" cy="194" r="10" fill="#fffdf5" stroke="#52724f" />
+                      </g>
+                      <path id="springDistance" stroke="#b49455" stroke-width="2" />
+                      <text x="65" y="40">x(t) = A cos(ωt)</text>
+                      <text id="springPosition" x="340" y="40">x = 0 cm</text></svg
+                    ><label for="springAmplitude"
+                      ><span>Amplituda A</span><output id="springValue">60 cm</output></label
+                    ><input
+                      id="springAmplitude"
+                      type="range"
+                      min="20"
+                      max="100"
+                      step="10"
+                      value="60"
+                    />
+                  </div>
+                  <footer>Większa amplituda oznacza większe wychylenie od równowagi.</footer>
+                </article>
+              </div>
+            </div>
+            <div class="hero-motion-control"><span>Trzy tematy. Jedna tablica.</span></div>
+          </div>
+        </section>
+        <div
+          class="subject-ribbon"
+          aria-label="Matematyka, fizyka i chemia. wspólna praca na tablicy"
+        >
+          <div class="ribbon-track" aria-hidden="true">
+            <span
+              >MATEMATYKA <i>✳</i> FIZYKA <i>✳</i> CHEMIA <i>✳</i> BIOLOGIA <i>✳</i> WSPÓLNE
+              ROZWIĄZANIA <i>✳</i></span
+            ><span
+              >MATEMATYKA <i>✳</i> FIZYKA <i>✳</i> CHEMIA <i>✳</i> BIOLOGIA <i>✳</i> WSPÓLNE
+              ROZWIĄZANIA <i>✳</i></span
+            >
+          </div>
+        </div>
+        <section id="pracownia" class="lesson-cinema" aria-labelledby="cinemaTitle">
+          <div class="cinema-heading">
+            <div>
+              <h2 id="cinemaTitle">Trudne zadania?<br />Rozwiążmy je razem!</h2>
+            </div>
+          </div>
+          <div class="lesson-films">
+            <article class="lesson-film">
+              <header>
+                <span><b>Teczka</b> / Ciąg arytmetyczny</span
+                ><span class="film-people">M <i>A</i></span>
+              </header>
+              <svg
+                viewBox="0 0 400 320"
+                role="img"
+                aria-label="a₁ = 3, r = 4. Oblicz a₁₀.. Rozwiązanie zapisywane przez Martę i Antka."
+              >
+                <defs>
+                  <pattern id="filmGrid0" width="20" height="20" patternUnits="userSpaceOnUse">
+                    <path d="M20 0H0V20" fill="none" stroke="#dde3d6" stroke-width=".65" />
+                  </pattern>
+                </defs>
+                <rect width="400" height="320" fill="url(#filmGrid0)" />
+                <rect
+                  x="20"
+                  y="18"
+                  width="360"
+                  height="59"
+                  rx="3"
+                  fill="#fffefb"
+                  stroke="#d1d8c7"
+                />
+                <text x="34" y="53" font-size="16">a₁ = 3, r = 4. Oblicz a₁₀.</text>
+                <g class="film-playback">
+                  <g
+                    class="written-ink"
+                    data-writer="marta"
+                    fill="none"
+                    stroke="#325945"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M13 9Q1 3 1 16Q1 28 13 18" transform="translate(34 125) scale(1)" />
+                    <path d="M14 7L14 24" transform="translate(34 125) scale(1)" />
+                    <path d="M3 6L9 1L9 24" transform="translate(54 125) scale(1)" />
+                    <path d="M3 24L15 24" transform="translate(54 125) scale(1)" />
+                    <path
+                      d="M9 1C-2 1 -2 25 8 25C20 25 20 1 9 1"
+                      transform="translate(74 125) scale(1)"
+                    />
+                    <path d="M1 9L15 9" transform="translate(114 125) scale(1)" />
+                    <path d="M1 17L15 17" transform="translate(114 125) scale(1)" />
+                    <path
+                      d="M1 3Q16 -3 15 6Q15 11 7 12Q18 11 16 20Q12 28 1 22"
+                      transform="translate(154 125) scale(1)"
+                    />
+                    <path d="M8 5L8 21" transform="translate(194 125) scale(1)" />
+                    <path d="M1 13L15 13" transform="translate(194 125) scale(1)" />
+                    <path
+                      d="M15 12Q2 17 1 7Q1 -2 12 1Q21 5 12 24"
+                      transform="translate(234 125) scale(1)"
+                    />
+                    <path d="M7 12L8 13" transform="translate(254 125) scale(1)" />
+                    <path d="M12 1L1 17L17 17" transform="translate(274 125) scale(1)" />
+                    <path d="M12 8L12 25" transform="translate(274 125) scale(1)" />
+                  </g>
+                  <g
+                    class="written-ink"
+                    data-writer="antek"
+                    fill="none"
+                    stroke="#a76543"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M13 9Q1 3 1 16Q1 28 13 18" transform="translate(34 180) scale(1)" />
+                    <path d="M14 7L14 24" transform="translate(34 180) scale(1)" />
+                    <path d="M3 6L9 1L9 24" transform="translate(54 180) scale(1)" />
+                    <path d="M3 24L15 24" transform="translate(54 180) scale(1)" />
+                    <path
+                      d="M9 1C-2 1 -2 25 8 25C20 25 20 1 9 1"
+                      transform="translate(74 180) scale(1)"
+                    />
+                    <path d="M1 9L15 9" transform="translate(114 180) scale(1)" />
+                    <path d="M1 17L15 17" transform="translate(114 180) scale(1)" />
+                    <path
+                      d="M1 3Q16 -3 15 6Q15 11 7 12Q18 11 16 20Q12 28 1 22"
+                      transform="translate(154 180) scale(1)"
+                    />
+                    <path d="M8 5L8 21" transform="translate(194 180) scale(1)" />
+                    <path d="M1 13L15 13" transform="translate(194 180) scale(1)" />
+                    <path
+                      d="M1 3Q16 -3 15 6Q15 11 7 12Q18 11 16 20Q12 28 1 22"
+                      transform="translate(234 180) scale(1)"
+                    />
+                    <path
+                      d="M15 2Q2 -1 1 15Q0 27 11 24Q21 19 12 13Q5 10 1 17"
+                      transform="translate(254 180) scale(1)"
+                    />
+                  </g>
+                  <g
+                    class="written-ink"
+                    data-writer="antek"
+                    fill="none"
+                    stroke="#a76543"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M13 9Q1 3 1 16Q1 28 13 18" transform="translate(34 235) scale(1)" />
+                    <path d="M14 7L14 24" transform="translate(34 235) scale(1)" />
+                    <path d="M3 6L9 1L9 24" transform="translate(54 235) scale(1)" />
+                    <path d="M3 24L15 24" transform="translate(54 235) scale(1)" />
+                    <path
+                      d="M9 1C-2 1 -2 25 8 25C20 25 20 1 9 1"
+                      transform="translate(74 235) scale(1)"
+                    />
+                    <path d="M1 9L15 9" transform="translate(114 235) scale(1)" />
+                    <path d="M1 17L15 17" transform="translate(114 235) scale(1)" />
+                    <path
+                      d="M1 3Q16 -3 15 6Q15 11 7 12Q18 11 16 20Q12 28 1 22"
+                      transform="translate(154 235) scale(1)"
+                    />
+                    <path
+                      d="M15 12Q2 17 1 7Q1 -2 12 1Q21 5 12 24"
+                      transform="translate(174 235) scale(1)"
+                    />
+                  </g>
+                  <g
+                    class="writing-cursor writer-marta"
+                    transform="translate(25 120)"
+                    data-layout="marta"
+                  >
+                    <path
+                      d="M0 0L3 20L8 14L15 14Z"
+                      fill="currentColor"
+                      stroke="#fffef7"
+                      stroke-width="1.5"
+                    />
+                    <rect x="12" y="17" width="62" height="23" rx="5" fill="currentColor" />
+                    <text x="20" y="33" fill="white" font-family="system-ui" font-size="11">
+                      Marta
+                    </text>
+                  </g>
+                  <g
+                    class="writing-cursor writer-antek"
+                    transform="translate(305 220)"
+                    data-layout="antek"
+                  >
+                    <path
+                      d="M0 0L3 20L8 14L15 14Z"
+                      fill="currentColor"
+                      stroke="#fffef7"
+                      stroke-width="1.5"
+                    />
+                    <rect x="12" y="17" width="62" height="23" rx="5" fill="currentColor" />
+                    <text x="20" y="33" fill="white" font-family="system-ui" font-size="11">
+                      Antek
+                    </text>
+                  </g>
+                </g>
+                <g transform="translate(143 286)">
+                  <rect width="114" height="25" rx="7" fill="#fffef7" stroke="#bdc9b4" />
+                  <text x="14" y="18" font-size="15" fill="#48614b">↖　✎　▧　T</text>
+                </g>
+              </svg>
+              <footer>
+                <span>01</span>
+                <h3>Dziesiąty wyraz ciągu.</h3>
+              </footer>
+            </article>
+            <article class="lesson-film">
+              <header>
+                <span><b>Teczka</b> / Prawdopodobieństwo</span
+                ><span class="film-people">M <i>A</i></span>
+              </header>
+              <svg
+                viewBox="0 0 400 320"
+                role="img"
+                aria-label="Rzucamy dwa razy uczciwą kostką. Oblicz prawdopodobieństwo, że suma oczek wyniesie 9. Rozwiązanie zapisywane przez Martę i Antka."
+              >
+                <defs>
+                  <pattern id="filmGrid1" width="20" height="20" patternUnits="userSpaceOnUse">
+                    <path d="M20 0H0V20" fill="none" stroke="#dde3d6" stroke-width=".65" />
+                  </pattern>
+                </defs>
+                <rect width="400" height="320" fill="url(#filmGrid1)" />
+                <rect
+                  x="20"
+                  y="18"
+                  width="360"
+                  height="59"
+                  rx="3"
+                  fill="#fffefb"
+                  stroke="#d1d8c7"
+                />
+                <text x="34" y="40" font-size="14">
+                  <tspan x="34">Rzucamy dwa razy uczciwą kostką.</tspan>
+                  <tspan x="34" dy="22">Oblicz prawdopodobieństwo sumy oczek 9.</tspan>
+                </text>
+                <g class="film-playback">
+                  <g
+                    class="written-ink"
+                    data-writer="marta"
+                    fill="none"
+                    stroke="#325945"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M15 2Q2 -1 1 15Q0 27 11 24Q21 19 12 13Q5 10 1 17"
+                      transform="translate(34 125) scale(1)"
+                    />
+                    <path d="M7 12L8 13" transform="translate(54 125) scale(1)" />
+                    <path
+                      d="M15 2Q2 -1 1 15Q0 27 11 24Q21 19 12 13Q5 10 1 17"
+                      transform="translate(74 125) scale(1)"
+                    />
+                    <path d="M1 9L15 9" transform="translate(114 125) scale(1)" />
+                    <path d="M1 17L15 17" transform="translate(114 125) scale(1)" />
+                    <path
+                      d="M1 3Q16 -3 15 6Q15 11 7 12Q18 11 16 20Q12 28 1 22"
+                      transform="translate(154 125) scale(1)"
+                    />
+                    <path
+                      d="M15 2Q2 -1 1 15Q0 27 11 24Q21 19 12 13Q5 10 1 17"
+                      transform="translate(174 125) scale(1)"
+                    />
+                  </g>
+                  <g
+                    class="written-ink"
+                    data-writer="antek"
+                    fill="none"
+                    stroke="#a76543"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M2 25L2 1Q19 -2 17 9Q16 15 2 13"
+                      transform="translate(34 180) scale(1)"
+                    />
+                    <path d="M1 9L15 9" transform="translate(74 180) scale(1)" />
+                    <path d="M1 17L15 17" transform="translate(74 180) scale(1)" />
+                    <path d="M12 1L1 17L17 17" transform="translate(114 180) scale(1)" />
+                    <path d="M12 8L12 25" transform="translate(114 180) scale(1)" />
+                    <path d="M15 0L1 26" transform="translate(134 180) scale(1)" />
+                    <path
+                      d="M1 3Q16 -3 15 6Q15 11 7 12Q18 11 16 20Q12 28 1 22"
+                      transform="translate(154 180) scale(1)"
+                    />
+                    <path
+                      d="M15 2Q2 -1 1 15Q0 27 11 24Q21 19 12 13Q5 10 1 17"
+                      transform="translate(174 180) scale(1)"
+                    />
+                  </g>
+                  <g
+                    class="written-ink"
+                    data-writer="antek"
+                    fill="none"
+                    stroke="#a76543"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M2 25L2 1Q19 -2 17 9Q16 15 2 13"
+                      transform="translate(34 235) scale(1)"
+                    />
+                    <path d="M1 9L15 9" transform="translate(74 235) scale(1)" />
+                    <path d="M1 17L15 17" transform="translate(74 235) scale(1)" />
+                    <path d="M3 6L9 1L9 24" transform="translate(114 235) scale(1)" />
+                    <path d="M3 24L15 24" transform="translate(114 235) scale(1)" />
+                    <path d="M15 0L1 26" transform="translate(134 235) scale(1)" />
+                    <path
+                      d="M15 12Q2 17 1 7Q1 -2 12 1Q21 5 12 24"
+                      transform="translate(154 235) scale(1)"
+                    />
+                  </g>
+                  <g
+                    class="writing-cursor writer-marta"
+                    transform="translate(25 120)"
+                    data-layout="marta"
+                  >
+                    <path
+                      d="M0 0L3 20L8 14L15 14Z"
+                      fill="currentColor"
+                      stroke="#fffef7"
+                      stroke-width="1.5"
+                    />
+                    <rect x="12" y="17" width="62" height="23" rx="5" fill="currentColor" />
+                    <text x="20" y="33" fill="white" font-family="system-ui" font-size="11">
+                      Marta
+                    </text>
+                  </g>
+                  <g
+                    class="writing-cursor writer-antek"
+                    transform="translate(305 220)"
+                    data-layout="antek"
+                  >
+                    <path
+                      d="M0 0L3 20L8 14L15 14Z"
+                      fill="currentColor"
+                      stroke="#fffef7"
+                      stroke-width="1.5"
+                    />
+                    <rect x="12" y="17" width="62" height="23" rx="5" fill="currentColor" />
+                    <text x="20" y="33" fill="white" font-family="system-ui" font-size="11">
+                      Antek
+                    </text>
+                  </g>
+                </g>
+                <g transform="translate(143 286)">
+                  <rect width="114" height="25" rx="7" fill="#fffef7" stroke="#bdc9b4" />
+                  <text x="14" y="18" font-size="15" fill="#48614b">↖　✎　▧　T</text>
+                </g>
+              </svg>
+              <footer>
+                <span>02</span>
+                <h3>Dwa rzuty. Suma 9.</h3>
+              </footer>
+            </article>
+            <article class="lesson-film">
+              <header>
+                <span><b>Teczka</b> / Równanie wykładnicze</span
+                ><span class="film-people">M <i>A</i></span>
+              </header>
+              <svg
+                viewBox="0 0 400 320"
+                role="img"
+                aria-label="Rozwiąż równanie: 2ˣ⁺¹ = 32.. Rozwiązanie zapisywane przez Martę i Antka."
+              >
+                <defs>
+                  <pattern id="filmGrid2" width="20" height="20" patternUnits="userSpaceOnUse">
+                    <path d="M20 0H0V20" fill="none" stroke="#dde3d6" stroke-width=".65" />
+                  </pattern>
+                </defs>
+                <rect width="400" height="320" fill="url(#filmGrid2)" />
+                <rect
+                  x="20"
+                  y="18"
+                  width="360"
+                  height="59"
+                  rx="3"
+                  fill="#fffefb"
+                  stroke="#d1d8c7"
+                />
+                <text x="34" y="53" font-size="16">Rozwiąż równanie: 2ˣ⁺¹ = 32.</text>
+                <g class="film-playback">
+                  <g
+                    class="written-ink"
+                    data-writer="marta"
+                    fill="none"
+                    stroke="#325945"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M1 6Q5 -2 12 2Q20 8 9 16L1 24L16 24"
+                      transform="translate(34 125) scale(1)"
+                    />
+                    <path d="M12 0Q0 12 12 27" transform="translate(54 114) scale(0.65)" />
+                    <path d="M2 5L14 22" transform="translate(68 114) scale(0.65)" />
+                    <path d="M14 5L2 22" transform="translate(68 114) scale(0.65)" />
+                    <path d="M8 5L8 21" transform="translate(82 114) scale(0.65)" />
+                    <path d="M1 13L15 13" transform="translate(82 114) scale(0.65)" />
+                    <path d="M3 6L9 1L9 24" transform="translate(96 114) scale(0.65)" />
+                    <path d="M3 24L15 24" transform="translate(96 114) scale(0.65)" />
+                    <path d="M3 0Q15 12 3 27" transform="translate(110 114) scale(0.65)" />
+                    <path d="M1 9L15 9" transform="translate(144 125) scale(1)" />
+                    <path d="M1 17L15 17" transform="translate(144 125) scale(1)" />
+                    <path
+                      d="M1 6Q5 -2 12 2Q20 8 9 16L1 24L16 24"
+                      transform="translate(184 125) scale(1)"
+                    />
+                    <path
+                      d="M16 1L2 1L2 11Q19 7 16 20Q12 28 1 22"
+                      transform="translate(204 114) scale(0.65)"
+                    />
+                  </g>
+                  <g
+                    class="written-ink"
+                    data-writer="antek"
+                    fill="none"
+                    stroke="#a76543"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M2 5L14 22" transform="translate(34 180) scale(1)" />
+                    <path d="M14 5L2 22" transform="translate(34 180) scale(1)" />
+                    <path d="M8 5L8 21" transform="translate(74 180) scale(1)" />
+                    <path d="M1 13L15 13" transform="translate(74 180) scale(1)" />
+                    <path d="M3 6L9 1L9 24" transform="translate(114 180) scale(1)" />
+                    <path d="M3 24L15 24" transform="translate(114 180) scale(1)" />
+                    <path d="M1 9L15 9" transform="translate(154 180) scale(1)" />
+                    <path d="M1 17L15 17" transform="translate(154 180) scale(1)" />
+                    <path
+                      d="M16 1L2 1L2 11Q19 7 16 20Q12 28 1 22"
+                      transform="translate(194 180) scale(1)"
+                    />
+                  </g>
+                  <g
+                    class="written-ink"
+                    data-writer="antek"
+                    fill="none"
+                    stroke="#a76543"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M2 5L14 22" transform="translate(34 235) scale(1)" />
+                    <path d="M14 5L2 22" transform="translate(34 235) scale(1)" />
+                    <path d="M1 9L15 9" transform="translate(74 235) scale(1)" />
+                    <path d="M1 17L15 17" transform="translate(74 235) scale(1)" />
+                    <path d="M12 1L1 17L17 17" transform="translate(114 235) scale(1)" />
+                    <path d="M12 8L12 25" transform="translate(114 235) scale(1)" />
+                  </g>
+                  <g
+                    class="writing-cursor writer-marta"
+                    transform="translate(25 120)"
+                    data-layout="marta"
+                  >
+                    <path
+                      d="M0 0L3 20L8 14L15 14Z"
+                      fill="currentColor"
+                      stroke="#fffef7"
+                      stroke-width="1.5"
+                    />
+                    <rect x="12" y="17" width="62" height="23" rx="5" fill="currentColor" />
+                    <text x="20" y="33" fill="white" font-family="system-ui" font-size="11">
+                      Marta
+                    </text>
+                  </g>
+                  <g
+                    class="writing-cursor writer-antek"
+                    transform="translate(305 220)"
+                    data-layout="antek"
+                  >
+                    <path
+                      d="M0 0L3 20L8 14L15 14Z"
+                      fill="currentColor"
+                      stroke="#fffef7"
+                      stroke-width="1.5"
+                    />
+                    <rect x="12" y="17" width="62" height="23" rx="5" fill="currentColor" />
+                    <text x="20" y="33" fill="white" font-family="system-ui" font-size="11">
+                      Antek
+                    </text>
+                  </g>
+                </g>
+                <g transform="translate(143 286)">
+                  <rect width="114" height="25" rx="7" fill="#fffef7" stroke="#bdc9b4" />
+                  <text x="14" y="18" font-size="15" fill="#48614b">↖　✎　▧　T</text>
+                </g>
+              </svg>
+              <footer>
+                <span>03</span>
+                <h3>Sprowadź do jednej podstawy.</h3>
+              </footer>
+            </article>
+          </div>
+          <div class="cinema-bottom">
+            <button class="btn btn-primary" data-action="guest-board">
+              Zacznij własną lekcję ↗
+            </button>
+          </div>
+        </section>
+
+        <section class="lesson-workflow" aria-labelledby="workflowTitle">
+          <div class="workflow-intro">
+            <h2 id="workflowTitle">Zadanie, wzór<br />i miejsce na rozwiązanie.</h2>
+            <p>
+              Wklej zdjęcie z podręcznika lub wycinek ekranu. Dopisz obliczenia. Zaznacz i przesuń
+              to, czego potrzebujesz.
+            </p>
+            <button class="btn btn-outline" data-action="guest-board">
+              Otwórz pustą tablicę ↗
+            </button>
+          </div>
+          <div class="workflow-features">
+            <article>
+              <span class="feature-symbol" aria-hidden="true">✎</span>
+              <div>
+                <h3>Pismo i rysunki</h3>
+                <p>Pisak, zakreślacz i kształty. Przytrzymaj Shift, by narysować prostą linię.</p>
+              </div>
+            </article>
+            <article>
+              <span class="feature-symbol" aria-hidden="true">ƒ</span>
+              <div>
+                <h3>Karty maturalne CKE</h3>
+                <p>Oryginalne wzory matematyczne i fizykochemiczne, z podziałem na działy.</p>
+              </div>
+            </article>
+            <article>
+              <span class="feature-symbol" aria-hidden="true">↗</span>
+              <div>
+                <h3>Przenieś, powiększ, dopisz</h3>
+                <p>
+                  Ctrl+V wkleja tekst i obrazy. Lasso zaznacza zdjęcia, notatki i całe
+                  rozwiązania.
+                </p>
+              </div>
+            </article>
+            <article>
+              <span class="feature-symbol" aria-hidden="true">=</span>
+              <div>
+                <h3>Kalkulator obok notatek</h3>
+                <p>Potęgi, pierwiastki, sinus i cosinus. Wynik wstawisz na tablicę.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="cennik" class="studio-plan" aria-labelledby="planTitle">
+          <div class="plan-intro">
+            <span class="small-label">TWOJE MIEJSCE NA KOREPETYCJE</span>
+            <h2 id="planTitle">Mniej szukania.<br /><em>Więcej uczenia.</em></h2>
+            <p>
+              Języki, przedmioty ścisłe czy przygotowanie do sprawdzianu. W Teczce macie miejsce
+              na każdą lekcję.
+            </p>
+            <h3 class="benefits-title">Co zyskujesz?</h3>
+            <ul class="plan-benefits">
+              <li>
+                <span class="benefit-mark" aria-hidden="true">✓</span>
+                <div>
+                  <strong>Porządek w materiałach</strong>
+                  <p>Osobne foldery i tablice dla uczniów, tematów lub kolejnych zajęć.</p>
+                </div>
+              </li>
+              <li>
+                <span class="benefit-mark" aria-hidden="true">✓</span>
+                <div>
+                  <strong>Wspólną pracę, bez przesyłania plików</strong>
+                  <p>Wyślij link i od razu piszcie, zaznaczajcie oraz omawiajcie zadania.</p>
+                </div>
+              </li>
+              <li>
+                <span class="benefit-mark" aria-hidden="true">✓</span>
+                <div>
+                  <strong>Notatki, do których wrócicie</strong>
+                  <p>
+                    Otwórzcie zapisaną tablicę na kolejnej lekcji i kontynuujcie od miejsca, w
+                    którym skończyliście.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="plan-offer">
+            <span class="plan-name">TECZKA PLUS</span>
+            <h3>Przestrzeń na kolejne lekcje</h3>
+            <p class="plan-description">
+              Dla tych, którzy chcą mieć materiały swoich uczniów pod ręką.
+            </p>
+            <div class="plan-price">14,99 <small>zł / miesiąc</small></div>
+            <ul>
+              <li>
+                <strong>Więcej tablic i folderów</strong
+                ><span>Przygotuj osobne miejsce na każdy temat.</span>
+              </li>
+              <li><strong>Zapisane lekcje</strong><span>Wracaj do notatek i rozwiązań.</span></li>
+              <li>
+                <strong>Wspólne pisanie na żywo</strong
+                ><span>Pracujcie razem na tej samej tablicy.</span>
+              </li>
+            </ul>
+            <button class="btn btn-primary" data-action="pricing">
+              Wybierz plan <span aria-hidden="true">↗</span>
+            </button>
+          </div>
+        </section>
+        <section class="seo-guide" aria-labelledby="onlineTitle">
+          <header class="faq-heading">
+            <span class="small-label">WARTO WIEDZIEĆ</span>
+            <h2 id="onlineTitle">Pierwsza lekcja w Teczce?</h2>
+            <p>Oto kilka odpowiedzi na dobry początek.</p>
+          </header>
+          <div class="seo-faq" id="pytania">
+            <details>
+              <summary>Do jakich korepetycji przyda się Teczka?</summary>
+              <p>
+                Do każdego przedmiotu, przy którym chcecie coś zapisać, pokazać lub wspólnie
+                przećwiczyć. Możecie układać zdania, zaznaczać fragmenty tekstu, tworzyć mapy
+                myśli i rozwiązywać zadania. To Wy decydujecie, jak wygląda lekcja.
+              </p>
+            </details>
+            <details>
+              <summary>Jak zaprosić ucznia na tablicę?</summary>
+              <p>
+                Otwórz tablicę i kliknij „Udostępnij”. Skopiuj link i wyślij go uczniowi. Gdy go
+                otworzy, możecie od razu pracować razem. Do rozmowy użyjcie komunikatora, z
+                którego zwykle korzystacie.
+              </p>
+            </details>
+            <details>
+              <summary>Czy muszę coś instalować?</summary>
+              <p>
+                Nie, wystarczy przeglądarka i połączenie z internetem. Otwierasz Teczkę, wybierasz
+                tablicę i możecie zaczynać.
+              </p>
+            </details>
+            <details>
+              <summary>Czy mogę spróbować bez konta?</summary>
+              <p>
+                Tak. Kliknij „Otwórz tablicę” na górze strony. Tablica gościa działa przez 24
+                godziny od utworzenia. Jeśli chcesz zachować materiały na kolejne zajęcia, załóż
+                konto i korzystaj z zapisanych tablic.
+              </p>
+            </details>
+            <details>
+              <summary>Jak dodać własne materiały?</summary>
+              <p>
+                Skopiuj tekst, zdjęcie lub wycinek ekranu i wklej go na tablicę skrótem Ctrl+V.
+                Możesz dopisać notatki, podkreślić ważne fragmenty i przesunąć materiały tam,
+                gdzie są potrzebne.
+              </p>
+            </details>
+            <details>
+              <summary>Kto ma dostęp do mojej tablicy?</summary>
+              <p>
+                Każdy, kto ma jej link, może ją zobaczyć i edytować. Dlatego wysyłaj go tylko
+                osobom, z którymi prowadzisz zajęcia.
+              </p>
+            </details>
+          </div>
+          <p class="faq-contact">
+            Masz inne pytanie?
+            <a href="mailto:kontakt@example.org"
+              >Napisz do nas <span aria-hidden="true">↗</span></a
+            >
+          </p>
+        </section>
+      </main>
+      <footer class="studio-footer">
+        <a class="brand" href="/" data-action="home">Teczka</a
+        ><span>Tablica do korepetycji online.</span>
+        <div>
+          <a href="#pytania">Pytania i odpowiedzi</a><a href="/terms.html">Regulamin</a
+          ><a href="/privacy.html">Prywatność</a><a href="mailto:kontakt@example.org">Kontakt</a>
+        </div>
+      </footer>
+    </div>
+
+    <div id="application" class="hidden">
+      <div class="app-shell">
+        <aside class="sidebar">
+          <a href="#" class="brand" data-action="home"
+            ><span class="brand-mark" data-icon="pencil-ruler"></span
+            ><span class="wordmark">Teczka<span class="dot">↗</span></span></a
+          >
+          <div class="side-label">Przestrzeń</div>
+          <button class="side-item active" data-section="dashboard">
+            <span data-icon="layout-dashboard"></span><span>Pulpit</span></button
+          ><button class="side-item" data-section="folders">
+            <span data-icon="folder"></span><span>Moi uczniowie</span></button
+          ><button class="side-item" data-section="shared">
+            <span data-icon="share-2"></span><span>Udostępnione</span>
+          </button>
+          <div data-layout="spacer"></div>
+          <div class="side-label">Pozostałe</div>
+          <button class="side-item" data-action="pricing">
+            <span data-icon="credit-card"></span><span>Subskrypcja</span></button
+          ><button class="side-item" data-action="help">
+            <span data-icon="circle-help"></span><span>Pomoc</span>
+          </button>
+          <div class="bottom">
+            <div class="trial-box">
+              <strong>Twój plan</strong>
+              <p>Test lokalny jest bezpłatny. Płatności nie są jeszcze włączone.</p>
+              <div class="progress"><span></span></div>
+            </div>
+            <div class="profile">
+              <span class="avatar">KO</span>
+              <div><strong>Korepetytor</strong><small>Konto lokalne</small></div>
+            </div>
+          </div>
+        </aside>
+        <div class="app-main">
+          <header class="topbar">
+            <div class="breadcrumbs" id="breadcrumb">Przestrzeń / <strong>Pulpit</strong></div>
+            <div class="top-actions">
+              <div class="search-wrap">
+                <span data-icon="search"></span
+                ><input
+                  id="search"
+                  placeholder="Szukaj folderów..."
+                  aria-label="Szukaj folderów"
+                />
+              </div>
+              <button class="notif" data-action="help" title="Informacje">
+                <span data-icon="bell"></span></button
+              ><span class="avatar" data-layout="avatar">KO</span>
+            </div>
+          </header>
+          <div id="mainBody" class="main-body"></div>
+        </div>
+      </div>
+    </div>
+    <div id="boardView">
+      <header class="board-top">
+        <button class="board-back" data-action="back-board" title="Wróć do folderu">
+          <span data-icon="arrow-left"></span>
+        </button>
+        <div>
+          <div class="board-title" id="boardName">Tablica</div>
+          <div class="board-subtitle">Nieskończona przestrzeń • zapis automatyczny</div>
+        </div>
+        <div class="space"></div>
+        <span class="save-ind">Zapisano</span>
+        <div class="people"><span class="person">TY</span><span class="person">+1</span></div>
+        <button class="btn btn-outline btn-small" data-action="share">
+          <span data-icon="link"></span> Udostępnij</button
+        ><button class="btn btn-outline btn-small" data-action="save-copy">
+          <span data-icon="bookmark"></span> Zapisz kopię</button
+        ><button class="btn btn-outline btn-small" data-action="export">
+          <span data-icon="download"></span> Eksport</button
+        ><button class="btn btn-primary btn-small" data-action="save-board">
+          <span data-icon="save"></span> Zapisz
+        </button>
+      </header>
+      <div id="boardAccount"></div>
+      <div id="boardArea" class="board-area">
+        <svg id="boardSvg" class="board-svg" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <pattern id="gridLight" width="24" height="24" patternUnits="userSpaceOnUse">
+              <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#e9edf6" stroke-width="1" />
+            </pattern>
+            <pattern id="gridDark" width="24" height="24" patternUnits="userSpaceOnUse">
+              <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#2a3445" stroke-width="1" />
+            </pattern>
+            <pattern id="dotsLight" width="24" height="24" patternUnits="userSpaceOnUse">
+              <circle cx="12" cy="12" r="1" fill="#dee2ee" />
+            </pattern>
+            <pattern id="dotsDark" width="24" height="24" patternUnits="userSpaceOnUse">
+              <circle cx="12" cy="12" r="1" fill="#414d60" />
+            </pattern>
+          </defs>
+          <g id="viewport">
+            <rect
+              id="gridRect"
+              x="-200000"
+              y="-200000"
+              width="400000"
+              height="400000"
+              fill="url(#gridLight)"
+            />
+            <g id="shapes"></g>
+            <g id="draft"></g>
+          </g>
+        </svg>
+        <div id="remoteCursors"></div>
+        <div id="guestNotice" hidden>
+          Jedna tablica bez konta. Nie zapisujemy jej na stałe. Załóż konto, aby zachować notatki.
+        </div>
+        <div class="toolbar" id="tools">
+          <button class="tool active" data-tool="pen" title="Pisak (P)">
+            <span data-icon="pencil"></span></button
+          ><button class="tool" data-tool="marker" title="Zakreślacz (H)">
+            <span data-icon="highlighter"></span></button
+          ><button class="tool" data-tool="erase" title="Gumka (E)">
+            <span data-icon="eraser"></span>
+          </button>
+          <div class="tool-sep"></div>
+          <button class="tool" data-tool="hand" title="Przesuwanie (V)">
+            <span data-icon="hand"></span></button
+          ><button class="tool" data-tool="line" title="Linia">
+            <span data-icon="minus"></span></button
+          ><button class="tool" data-tool="rectangle" title="Prostokąt">
+            <span data-icon="square"></span></button
+          ><button class="tool" data-tool="arrow" title="Strzałka">
+            <span data-icon="move-up-right"></span></button
+          ><button class="tool" data-tool="text" title="Tekst">
+            <span data-icon="type"></span>
+          </button>
+          <div class="tool-sep"></div>
+          <button class="tool" data-action="undo" title="Cofnij (Ctrl+Z)">
+            <span data-icon="undo-2"></span></button
+          ><button class="tool" data-action="redo" title="Ponów (Ctrl+Shift+Z)">
+            <span data-icon="redo-2"></span>
+          </button>
+        </div>
+        <div class="brushbar">
+          <div class="palette" id="colors"></div>
+          <span data-layout="divider"></span><label>Grubość</label
+          ><input id="brushSize" type="range" min="1" max="16" value="2" /><span
+            id="sizeDisplay"
+            data-layout="size"
+            >2px</span
+          >
+          <div class="ink-setting">
+            <label for="inkSmooth">Wygładzanie</label
+            ><select id="inkSmooth">
+              <option value="0">Wył.</option>
+              <option value="0.55">Lekkie</option>
+              <option value="0.85" selected>Naturalne</option>
+              <option value="1">Mocne</option>
+            </select>
+          </div>
+        </div>
+        <div class="board-bottom-left">
+          <div class="board-pill">
+            <button data-action="theme" title="Jasny / ciemny motyw">
+              <span data-icon="moon"></span></button
+            ><button data-action="grid" title="Zmień kratkę">
+              <span data-icon="grid-3x3"></span></button
+            ><button data-action="reset-view" title="Wycentruj">
+              <span data-icon="maximize"></span>
+            </button>
+          </div>
+        </div>
+        <div class="board-bottom-right">
+          <div class="board-pill">
+            <button data-action="zoom-out"><span data-icon="minus"></span></button
+            ><span id="zoomText">100%</span
+            ><button data-action="zoom-in"><span data-icon="plus"></span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="modalRoot"></div>
+    <div id="toastRoot"></div>
+    <input id="uploadInput" type="file" multiple hidden />
+    <script src="/js/smooth-ink.js"></script>
+    <script src="/js/calculator.js"></script>
+    <script src="/js/unit-circle.js" defer></script>
+    <script src="/js/app.js"></script>
+    <script src="/js/animation.js"></script>
+  </body>
+</html>

@@ -1,0 +1,15 @@
+data/
+.env
+.env.*
+node_modules/
+*.sqlite*
+*.db
+*.log
+*.key
+*.pem
+*.jks
+*.zip
+*.tar.gz
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,9 @@
+#boardArea:not(.dark) {
+  background: #f1f3f2;
+}
+#gridLight path {
+  stroke: #cdd4d1;
+}
+#dotsLight circle {
+  fill: #b9c3be;
+}

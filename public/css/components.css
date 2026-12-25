@@ -1,0 +1,189 @@
+[data-layout='marta'] {
+  color: #325945;
+}
+[data-layout='antek'] {
+  color: #a76543;
+}
+[data-layout='spacer'] {
+  height: 24px;
+}
+[data-layout='avatar'] {
+  width: 36px;
+  height: 36px;
+}
+[data-layout='divider'] {
+  border-left: 1px solid #e5e7ee;
+  height: 24px;
+}
+[data-layout='size'] {
+  font-size: 11px;
+  color: #858ca0;
+  min-width: 24px;
+}
+.section-bar[data-section] {
+  margin-top: 0;
+}
+.section-bar[data-section='folders'] {
+  margin-top: 35px;
+}
+.folder-glyph[data-folder='#715ff5'] {
+  background: #f0edff;
+  color: #715ff5;
+}
+.folder-glyph[data-folder='#efa75a'] {
+  background: #fff2e2;
+  color: #efa75a;
+}
+.folder-glyph[data-folder='#30b588'] {
+  background: #e7f8ef;
+  color: #30b588;
+}
+.folder-glyph[data-folder='#e77b9d'] {
+  background: #ffe9f1;
+  color: #e77b9d;
+}
+.folder-glyph[data-folder='#53a6dc'] {
+  background: #e8f5ff;
+  color: #53a6dc;
+}
+.folder-glyph[data-folder='#8e92aa'] {
+  background: #eeeff6;
+  color: #8e92aa;
+}
+.color-dot[data-color='#2d3351'] {
+  background: #2d3351;
+}
+.color-dot[data-color='#68748b'] {
+  background: #68748b;
+}
+.color-dot[data-color='#635cf6'] {
+  background: #635cf6;
+}
+.color-dot[data-color='#bd58d0'] {
+  background: #bd58d0;
+}
+.color-dot[data-color='#2383d6'] {
+  background: #2383d6;
+}
+.color-dot[data-color='#29b3d1'] {
+  background: #29b3d1;
+}
+.color-dot[data-color='#19a985'] {
+  background: #19a985;
+}
+.color-dot[data-color='#80b83e'] {
+  background: #80b83e;
+}
+.color-dot[data-color='#f6ad41'] {
+  background: #f6ad41;
+}
+.color-dot[data-color='#ef8050'] {
+  background: #ef8050;
+}
+.color-dot[data-color='#f05b74'] {
+  background: #f05b74;
+}
+.color-dot[data-color='#a77b58'] {
+  background: #a77b58;
+}
+.color-dot[data-color='#17251e'] {
+  background: #17251e;
+}
+.color-dot[data-color='#000000'] {
+  background: #000000;
+}
+.color-dot[data-color='#ffffff'] {
+  background: #ffffff;
+}
+.color-dot[data-color='#6b7280'] {
+  background: #6b7280;
+}
+.color-dot[data-color='#cbd5e1'] {
+  background: #cbd5e1;
+}
+.color-dot[data-color='#7f1d1d'] {
+  background: #7f1d1d;
+}
+.color-dot[data-color='#dc2626'] {
+  background: #dc2626;
+}
+.color-dot[data-color='#f97316'] {
+  background: #f97316;
+}
+.color-dot[data-color='#fbbf24'] {
+  background: #fbbf24;
+}
+.color-dot[data-color='#fef08a'] {
+  background: #fef08a;
+}
+.color-dot[data-color='#14532d'] {
+  background: #14532d;
+}
+.color-dot[data-color='#16a34a'] {
+  background: #16a34a;
+}
+.color-dot[data-color='#84cc16'] {
+  background: #84cc16;
+}
+.color-dot[data-color='#2dd4bf'] {
+  background: #2dd4bf;
+}
+.color-dot[data-color='#0e7490'] {
+  background: #0e7490;
+}
+.color-dot[data-color='#0284c7'] {
+  background: #0284c7;
+}
+.color-dot[data-color='#2563eb'] {
+  background: #2563eb;
+}
+.color-dot[data-color='#1e3a8a'] {
+  background: #1e3a8a;
+}
+.color-dot[data-color='#7c3aed'] {
+  background: #7c3aed;
+}
+.color-dot[data-color='#c084fc'] {
+  background: #c084fc;
+}
+.color-dot[data-color='#db2777'] {
+  background: #db2777;
+}
+.color-dot[data-color='#f9a8d4'] {
+  background: #f9a8d4;
+}
+.color-dot[data-color='#92400e'] {
+  background: #92400e;
+}
+.color-dot[data-color='#c89e76'] {
+  background: #c89e76;
+}
+.btn[data-tab-button] {
+  border-radius: 0;
+  border-bottom: 2px solid transparent;
+  color: #999;
+}
+.btn.btn-quiet[data-tab-button] {
+  border-bottom-color: var(--primary);
+  color: var(--primary);
+}
+[data-layout='tabs'] {
+  margin: 32px 0 19px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  border-bottom: 1px solid #e7e9f0;
+}
+[data-layout='recent'] {
+  margin-top: 28px;
+}
+[data-layout='hint'] {
+  margin-top: 18px;
+}
+[data-layout='export'] {
+  display: grid;
+  gap: 11px;
+}
+[data-layout='count'] {
+  font: 16px system-ui;
+}
